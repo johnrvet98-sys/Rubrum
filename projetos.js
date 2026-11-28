@@ -3,35 +3,25 @@
  *  PORTFÓLIO RUBRUM — LISTA DE PROJETOS
  * ============================================================
  *  É só editar esta lista para escolher o que aparece no site.
+ *  A ordem aqui é a ordem no site.
  *
  *  Cada projeto tem:
  *    nome       → título do card
- *    categoria  → "Sites", "Sistemas", "E-commerce" ou "Convites"
+ *    categoria  → ex.: "Sites", "Sistemas", "E-commerce"
  *    descricao  → uma ou duas frases
  *    imagem     → arquivo dentro de assets/projetos/ (16:9 fica melhor)
  *    link       → endereço publicado do projeto.
- *                 Deixe "" (vazio) e o botão vira "Pedir uma demonstração",
+ *                 Deixe "" (vazio) e o botão vira "Pedir demonstração",
  *                 que abre o WhatsApp citando o nome do projeto.
- *    tags       → palavras curtas mostradas junto da categoria
- *    destaque   → true = aparece grande, em "Trabalhos selecionados"
- *                 (recomendado: 3 projetos). Os outros vão para
- *                 "Mais projetos", em grade.
+ *    tags       → até 3 palavras curtas
+ *    cor        → cor do brilho atrás do card (combine com o projeto)
+ *    destaque   → true = card grande. Use em UM projeto só (o primeiro).
  *
  *  Para TIRAR um projeto: apague o bloco { ... } dele.
  *  Para ADICIONAR: copie um bloco, cole e troque os textos.
- *  A ordem aqui é a ordem no site.
  * ============================================================
  */
 window.PROJETOS = [
-  {
-    nome: "SOS Mini Entulhos",
-    categoria: "Sistemas",
-    descricao:
-      "Plataforma de gestão de coletas de entulho e aluguel de caçambas, com app Android/iPhone para a equipe e rastreamento por GPS.",
-    imagem: "assets/projetos/sos-mini-entulhos.webp",
-    link: "",
-    tags: ["Web + App", "GPS", "Painel admin"],
-  },
   {
     nome: "Rubi Bettas",
     categoria: "E-commerce",
@@ -40,62 +30,77 @@ window.PROJETOS = [
     imagem: "assets/projetos/rubi-bettas.webp",
     link: "",
     tags: ["Loja virtual", "Carrinho", "Mobile"],
+    cor: "#5b4bd6",
     destaque: true,
-  },
-  {
-    nome: "Fuapa Store",
-    categoria: "E-commerce",
-    descricao:
-      "Loja de fight wear e equipamentos de Jiu-Jitsu com categorias, busca, contas de cliente e painel administrativo.",
-    imagem: "assets/projetos/fuapa-store.webp",
-    link: "",
-    tags: ["Loja virtual", "Busca", "Painel admin"],
   },
   {
     nome: "Mr. Candy",
     categoria: "E-commerce",
     descricao:
-      "Vitrine digital de cafés e bebidas organizada por marca, com carrinho e pedido finalizado direto no WhatsApp.",
+      "Vitrine de cafés e bebidas organizada por marca, com carrinho e pedido direto no WhatsApp.",
     imagem: "assets/projetos/mr-candy.webp",
     link: "",
-    tags: ["Catálogo", "Pedido no WhatsApp"],
-    destaque: true,
+    tags: ["Catálogo", "WhatsApp"],
+    cor: "#e0a526",
   },
   {
     nome: "Lucas Kekel",
-    categoria: "Sites",
+    categoria: "Site pessoal",
     descricao:
-      "Site-portfólio de atleta de Jiu-Jitsu: trajetória, galeria, vídeos de lutas e contato para patrocínio.",
+      "Site de atleta de Jiu-Jitsu com trajetória, galeria, vídeos de lutas e contato para patrocínio.",
     imagem: "assets/projetos/lucas-kekel.webp",
     link: "",
-    tags: ["Portfólio", "Galeria", "Vídeos"],
-    destaque: true,
+    tags: ["Portfólio", "Galeria"],
+    cor: "#bfb6aa",
+  },
+  {
+    nome: "Fuapa Store",
+    categoria: "E-commerce",
+    descricao:
+      "Loja de fight wear com categorias, busca, contas de cliente e painel administrativo.",
+    imagem: "assets/projetos/fuapa-store.webp",
+    link: "",
+    tags: ["Loja virtual", "Painel"],
+    cor: "#3b6cf0",
   },
   {
     nome: "Franco dos Santos",
-    categoria: "Sites",
+    categoria: "Site pessoal",
     descricao:
-      "Site pessoal de atleta e professor faixa-preta, com resultados, aulas, parcerias e agendamento.",
+      "Site de atleta e professor faixa-preta com resultados, aulas, parcerias e agendamento.",
     imagem: "assets/projetos/franco-dos-santos.webp",
     link: "",
-    tags: ["Site pessoal", "Agendamento"],
+    tags: ["Aulas", "Agendamento"],
+    cor: "#c9a24a",
+  },
+  {
+    nome: "SOS Mini Entulhos",
+    categoria: "Sistema + App",
+    descricao:
+      "Gestão de coletas e caçambas com app para a equipe e rastreamento por GPS.",
+    imagem: "assets/projetos/sos-mini-entulhos.webp",
+    link: "",
+    tags: ["App", "GPS"],
+    cor: "#4a9a33",
   },
   {
     nome: "Thiago Ferrari Coach",
-    categoria: "Sistemas",
+    categoria: "Sistema",
     descricao:
-      "Plataforma para personal trainer: área do personal e do aluno, treinos, evolução e acompanhamento.",
+      "Plataforma para personal trainer com área do aluno, treinos e acompanhamento.",
     imagem: "assets/projetos/fit-trainer.webp",
     link: "",
     tags: ["Área do aluno", "Treinos"],
+    cor: "#a6d21c",
   },
   {
     nome: "Fisio Ouro",
-    categoria: "Sistemas",
+    categoria: "Sistema",
     descricao:
-      "Sistema para clínica de fisioterapia e pilates: pacientes, agenda, fichas online e lembretes por WhatsApp.",
+      "Sistema para clínica de fisioterapia e pilates com agenda, fichas online e lembretes.",
     imagem: "assets/projetos/fisio-ouro.webp",
     link: "",
-    tags: ["Agenda", "Prontuário", "WhatsApp"],
+    tags: ["Agenda", "Lembretes"],
+    cor: "#c79a3a",
   },
 ];
