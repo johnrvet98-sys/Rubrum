@@ -8,14 +8,13 @@
  *  Cada projeto tem:
  *    nome       → título do card
  *    categoria  → ex.: "Sites", "Sistemas", "E-commerce"
- *    descricao  → uma ou duas frases
+ *    descricao  → uma frase (para referência)
  *    imagem     → arquivo dentro de assets/projetos/ (16:9 fica melhor)
  *    link       → endereço publicado do projeto.
- *                 Deixe "" (vazio) e o botão vira "Pedir demonstração",
+ *                 Deixe "" (vazio) e o botão vira "Solicitar demonstração",
  *                 que abre o WhatsApp citando o nome do projeto.
- *    tags       → até 3 palavras curtas
- *    cor        → cor do brilho atrás do card (combine com o projeto)
- *    destaque   → true = card grande. Use em UM projeto só (o primeiro).
+ *    mostrar    → false = fica guardado aqui, mas não aparece no site.
+ *                 (Dica: 3 ou 6 projetos deixam a grade completa.)
  *
  *  Para TIRAR um projeto: apague o bloco { ... } dele.
  *  Para ADICIONAR: copie um bloco, cole e troque os textos.
@@ -92,6 +91,7 @@ window.PROJETOS = [
     link: "",
     tags: ["Área do aluno", "Treinos"],
     cor: "#a6d21c",
+    mostrar: false,
   },
   {
     nome: "Fisio Ouro",
@@ -102,5 +102,6 @@ window.PROJETOS = [
     link: "",
     tags: ["Agenda", "Lembretes"],
     cor: "#c79a3a",
+    mostrar: false,
   },
 ];
